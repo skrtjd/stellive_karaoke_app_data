@@ -1,5 +1,37 @@
 [
   {
+    "song_ID":"S000502",
+    "title": "시간의 비, 최종전쟁",
+    "title_jp": "時ノ雨、最終戦争",
+    "originalArtist": "Orangestar(feat.IA)",
+    "tj": "28650",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": "44103",
+    "japan":
+    {
+      "joysound": [       
+        {
+          "type": "standard",
+          "number": "689105",
+          "label": "일반 반주(월피스 카터 vocal)"
+        },
+        {
+          "type": "vocal_assist",
+          "number": "971594",
+          "label": "보컬 어시스트(월피스 카터 vocal)"
+        }
+      ],
+      "dam": [      
+        {
+          "type": "standard",
+          "number": "7106-92",
+          "label": "일반 반주(월피스 카터 vocal)"
+        }
+      ]
+    }
+  },
+  {
     "song_ID":"S000501",
     "title": "Toxic till the end",
     "title_jp": "トクシックティルジエンド",
