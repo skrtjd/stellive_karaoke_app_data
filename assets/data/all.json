@@ -4570,6 +4570,22 @@
     }
   },
   {
+    "title": "時ノ雨、最終戦争(시간의 비, 최종전쟁)",
+    "originalArtist": "Orangestar(feat.IA)",
+    "tj": "28650",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": "44103",
+    "_source": {
+      "member": "mary",
+      "category": "cover",
+      "file": "assets/data/mary/cover.json",
+      "location": [
+        1
+      ]
+    }
+  },
+  {
     "title": "봄꿈",
     "originalArtist": "네네코 마시로",
     "tj": "71052",
