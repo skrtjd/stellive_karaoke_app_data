@@ -1,0 +1,4 @@
+/assets/data/archive.json text eol=lf
+/assets/data/*/*_ID.json text eol=lf
+/assets/data/catalog.json text eol=lf
+/assets/data/meta.json text eol=lf
