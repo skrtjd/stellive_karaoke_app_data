@@ -11442,10 +11442,10 @@
     "title":"Bunny Girl",
     "title_jp":null,
     "originalArtist":"AKASAKI",
-    "tj":null,
-    "tj60":null,
-    "tj60mr":null,
-    "ky":null,
+    "tj": "52693",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": "57738",
     "japan":
     {
       "joysound": [
