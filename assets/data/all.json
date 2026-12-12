@@ -5788,6 +5788,22 @@
     }
   },
   {
+    "title": "ねむるまち(잠이 드는 거리)",
+    "originalArtist": "くじら(쿠지라)(feat. yama)",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "nana",
+      "category": "cover",
+      "file": "assets/data/nana/cover.json",
+      "location": [
+        32
+      ]
+    }
+  },
+  {
     "title": "Born To Run",
     "originalArtist": "하나코 나나",
     "collaboWith": "봉누도 OST",
