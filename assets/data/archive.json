@@ -1,6 +1,6 @@
 [
   {
-    "song_ID":"S000504",
+    "song_ID":"S000503",
     "title": "시간의 비, 최종전쟁",
     "title_jp": "時ノ雨、最終戦争",
     "originalArtist": "Orangestar(feat.IA)",
@@ -32,7 +32,7 @@
     }
   },
   {
-    "song_ID":"S000503",
+    "song_ID":"S000502",
     "title": "Toxic till the end",
     "title_jp": "トクシックティルジエンド",
     "originalArtist": "로제(ROSÉ)",
@@ -63,38 +63,6 @@
         {
           "type": "standard",
           "number": "1231-90",
-          "label": "Nipponglish ver."
-        }
-      ]
-    }
-  },
-  {
-    "song_ID":"S000502",
-    "title": "deja vu",
-    "title_jp": "デジャブ",
-    "originalArtist": "Olivia Rodrigo",
-    "tj": "23745",
-    "tj60": null,
-    "tj60mr": null,
-    "ky": null,
-    "japan":
-    {
-      "joysound": [       
-        {
-          "type": "standard",
-          "number": "495040",
-          "label": "일반 반주"
-        }
-      ],
-      "dam": [        
-        {
-          "type": "standard",
-          "number": "4073-38",
-          "label": "일반 반주"
-        },
-        {
-          "type": "standard",
-          "number": "4104-75",
           "label": "Nipponglish ver."
         }
       ]
