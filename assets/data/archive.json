@@ -1,20 +1,5 @@
 [
   {
-    "song_ID":"S000504",
-    "title": "test_data",
-    "title_jp": "test_data",
-    "originalArtist": "test_data",
-    "tj": null,
-    "tj60": null,
-    "tj60mr": null,
-    "ky": null,
-    "japan":
-    {
-      "joysound": [],
-      "dam": []
-    }
-  },
-  {
     "song_ID":"S000503",
     "title": "시간의 비, 최종전쟁",
     "title_jp": "時ノ雨、最終戦争",
