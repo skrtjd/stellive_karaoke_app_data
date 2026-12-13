@@ -3856,6 +3856,22 @@
     }
   },
   {
+    "title": "ヤラララ(야라라라)",
+    "originalArtist": "뭐든지모에화(AnythingBecomeMoe)",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "lize",
+      "category": "cover",
+      "file": "assets/data/lize/cover.json",
+      "location": [
+        34
+      ]
+    }
+  },
+  {
     "title": "끝나지 않은 노래",
     "originalArtist": "지인",
     "collaboWith": "명조:워더링 웨이브",
