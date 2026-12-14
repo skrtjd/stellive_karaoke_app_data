@@ -1,6 +1,6 @@
 {
-  "dataVersion": 7,
-  "updatedAt": "2026-12-13T11:32:45+00:00",
+  "dataVersion": 8,
+  "updatedAt": "2026-12-14T03:23:33+00:00",
   "files": {
     "assets/data/archive.json": {
       "sha256": "e48cb249953b52cb9a9aae49ba5849ab995077189710c77b6e32fe56e702e835"
@@ -57,7 +57,7 @@
       "sha256": "ec58274c86fa4516e9b6edf90882277d9f04a672c47533d0fedf8972e175479d"
     },
     "assets/data/lize/cover_ID.json": {
-      "sha256": "d1b157502b0c38bedd0aa53dbd8751659d5e900945ca29fb9e6b5b185d26ee19"
+      "sha256": "c296ce750044bacba3bb8a6409ee3ff5bfb02a1a6a28a48911ff8de66bc08372"
     },
     "assets/data/lize/mashup_ID.json": {
       "sha256": "ebdc74ddae60c2516fc043460cc7eac1ee3d6c49a549c56fdbca612d6d6d3a0e"
