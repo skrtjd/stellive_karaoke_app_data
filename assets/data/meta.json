@@ -1,6 +1,6 @@
 {
-  "dataVersion": 10,
-  "updatedAt": "2026-12-16T09:36:33+00:00",
+  "dataVersion": 11,
+  "updatedAt": "2026-12-16T09:36:43+00:00",
   "files": {
     "assets/data/archive.json": {
       "sha256": "90c9f3436d72cf0fa532be6d337328548c5ab4b1eb1baea5a5054c32be0a209f"
@@ -66,7 +66,7 @@
       "sha256": "7e33452c2587e374b871817daeb5aed303ef47e10d37774fe477c4d359d0a547"
     },
     "assets/data/mary/cover_ID.json": {
-      "sha256": "35b2595ebaa4b873a12720b54479d43c20a7b27eae5b99c7cfba633a4d2a9562"
+      "sha256": "760c2c3126cd52a3705338bdc0c00e6c08f78b86e28d6ac2cb54063fd59b5952"
     },
     "assets/data/mashiro/cover_ID.json": {
       "sha256": "4065c2581f1a6984d4259ea8134bbbd3be249ee98d1e36abd8451a85cff2daa8"
