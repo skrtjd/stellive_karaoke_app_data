@@ -4618,6 +4618,22 @@
     }
   },
   {
+    "title": "紅蓮華(홍련화)",
+    "originalArtist": "LiSA",
+    "tj": "68047",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": "44419",
+    "_source": {
+      "member": "mary",
+      "category": "cover",
+      "file": "assets/data/mary/cover.json",
+      "location": [
+        2
+      ]
+    }
+  },
+  {
     "title": "봄꿈",
     "originalArtist": "네네코 마시로",
     "tj": "71052",
