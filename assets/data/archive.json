@@ -1,5 +1,92 @@
 [
   {
+    "song_ID":"S000505",
+    "title": "홍련화",
+    "title_jp": "紅蓮華",
+    "originalArtist": "LiSA",
+    "tj": "68047",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": "44419",
+    "japan":
+    {
+      "joysound": [
+        {
+          "type": "official_video",
+          "number": "715763",
+          "label": "본인 영상"
+        },
+        {
+          "type": "standard",
+          "number": "439817",
+          "label": "일반 반주"
+        },
+        {
+          "type": "vocal_assist",
+          "number": "979649",
+          "label": "보컬 어시스트"
+        },
+        {
+          "type": "guitar_navi",
+          "number": "975959",
+          "label": "기타 내비게이션"
+        },
+        {
+          "type": "anime_video",
+          "number": "716452",
+          "label": "애니메이션 영상 ver."
+        },
+        {
+          "type": "anime_video",
+          "number": "716385",
+          "label": "애니메이션 영상 TV Size"
+        },
+        {
+          "type": "short_version",
+          "number": "494348",
+          "label": "사비카라(サビカラ)"
+        },
+        {
+          "type": "music_video",
+          "number": "875900",
+          "label": "뮤직비디오"
+        }
+      ],
+      "dam": [
+        {
+          "type": "official_video",
+          "number": "4765-73",
+          "label": "본인 영상"
+        },
+        {
+          "type": "anime_video",
+          "number": "4766-16",
+          "label": "애니메이션 영상 TV Size"
+        },
+        {
+          "type": "instrumental",
+          "number": "4766-14",
+          "label": "명연 피아노 미노 하루키"
+        },
+        {
+          "type": "anime_video",
+          "number": "4765-86",
+          "label": "애니메이션 영상 ver."
+        },
+        {
+          "type": "standard",
+          "number": "4766-20",
+          "label": "From THE FIRST TAKE"
+        },
+        {
+          "type": "live_vocal",
+          "number": "4765-81",
+          "label": "생음, 본인 가창, LiVE is Smile Always～364+JOKER～ at YOKOHAMA ARENA"
+        }
+      ]
+    }
+  },
+  {
     "song_ID":"S000504",
     "title": "야라라라(YARARARA)",
     "title_jp": "ヤラララ",
