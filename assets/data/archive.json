@@ -1,5 +1,35 @@
 [
   {
+    "song_ID":"S000507",
+    "title": "Christmas just makes me happy",
+    "title_jp": null,
+    "originalArtist": "스텔라이브",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "japan":
+    {
+      "joysound": [],
+      "dam": []
+    }
+  },
+  {
+    "song_ID":"S000506",
+    "title": "FANFARE!",
+    "title_jp": null,
+    "originalArtist": "스텔라이브",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "japan":
+    {
+      "joysound": [],
+      "dam": []
+    }
+  },
+  {
     "song_ID":"S000505",
     "title": "홍련화",
     "title_jp": "紅蓮華",
