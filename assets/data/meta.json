@@ -1,9 +1,9 @@
 {
-  "dataVersion": 16,
-  "updatedAt": "2026-12-20T10:57:57+00:00",
+  "dataVersion": 17,
+  "updatedAt": "2026-12-20T15:02:43+00:00",
   "files": {
     "assets/data/archive.json": {
-      "sha256": "2ce386d2c671962fd0caccfbbd867b3d753d57b5a972727f9af69e4625b2fd1b"
+      "sha256": "91fb64e93bc43c9da9b46992c809938af64d8e0ab1ff3256f2f4fed60eb641b1"
     },
     "assets/data/GS/concerts_ID.json": {
       "sha256": "a8dd0b158a5c521906280e699764f4049918529c37437b371a03b9c77c4328f9"
