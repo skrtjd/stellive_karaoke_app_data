@@ -1,9 +1,9 @@
 {
-  "dataVersion": 17,
-  "updatedAt": "2026-12-20T15:02:43+00:00",
+  "dataVersion": 18,
+  "updatedAt": "2026-12-20T15:05:10+00:00",
   "files": {
     "assets/data/archive.json": {
-      "sha256": "91fb64e93bc43c9da9b46992c809938af64d8e0ab1ff3256f2f4fed60eb641b1"
+      "sha256": "80b829afac926d0d804ff0cef51a1407adade1285663c2de98588db57ca070c6"
     },
     "assets/data/GS/concerts_ID.json": {
       "sha256": "a8dd0b158a5c521906280e699764f4049918529c37437b371a03b9c77c4328f9"
@@ -12,7 +12,7 @@
       "sha256": "434d3b5fa15acdaba02c1376b31f89917a2577237c27c2bbd3fbdf5e200894bb"
     },
     "assets/data/GS/original_ID.json": {
-      "sha256": "30f2fae3f89423b4695a3cc7b1d633112cd7b74a082730426b3251a8c3abec10"
+      "sha256": "b825db28edc754b6233956d6a343526401066deb9639d0664f733a2d2277b1a1"
     },
     "assets/data/hina/collabo_ID.json": {
       "sha256": "ec937d4a2cc17c7ac0a2896ef940f67657de40745bd272db6212be560ed6af76"
