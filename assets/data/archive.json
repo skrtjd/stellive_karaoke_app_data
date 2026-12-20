@@ -14374,10 +14374,10 @@
     "title":"낙향",
     "title_jp":"都落ち",
     "originalArtist":"ヨルシカ",
-    "tj":null,
-    "tj60":null,
-    "tj60mr":null,
-    "ky":null,
+    "tj": "68450",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": "57789",
     "japan":
     {
       "joysound": [
