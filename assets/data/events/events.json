@@ -19,6 +19,6 @@
     ],
     "providers": ["TJ"],
     "reward": "아크릴 키링",
-    "enabled": false
+    "enabled": true
   }
 ]
