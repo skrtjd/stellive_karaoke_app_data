@@ -23,7 +23,7 @@
     "maxSubmissions": 3,
     "showLeaderboard": true,
     "winnerCount": 2,
-    "announcementDate": "2027-12-29T18:00:00+09:00"
+    "announcementDate": "2027-12-29T18:00:00+09:00",
     "enabled": false
   }
 ]
