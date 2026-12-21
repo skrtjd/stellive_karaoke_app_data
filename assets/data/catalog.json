@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "files": [
     "GS/concerts_ID.json",
     "GS/cover_ID.json",
@@ -22,6 +22,7 @@
     "lize/cover_ID.json",
     "lize/mashup_ID.json",
     "lize/original_ID.json",
+    "mary/collabo_ID.json",
     "mary/cover_ID.json",
     "mashiro/cover_ID.json",
     "mashiro/mingical_ID.json",

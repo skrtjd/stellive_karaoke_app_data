@@ -4683,6 +4683,22 @@
     }
   },
   {
+    "title": "APPETITE",
+    "originalArtist": "정소연",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "mary",
+      "category": "collabo",
+      "file": "assets/data/mary/collabo.json",
+      "location": [
+        0
+      ]
+    }
+  },
+  {
     "title": "봄꿈",
     "originalArtist": "네네코 마시로",
     "tj": "71052",
