@@ -2316,6 +2316,23 @@
     }
   },
   {
+    "title": "Burning Line",
+    "originalArtist": "이터널 리턴, 유즈하 리코, 사키하네 후야",
+    "collaboWith": "이터널 리턴",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "huya",
+      "category": "collabo",
+      "file": "assets/data/huya/collabo.json",
+      "location": [
+        0
+      ]
+    }
+  },
+  {
     "title": "ADDICT!ON",
     "originalArtist": "아이리 칸나",
     "tj": "83718",
