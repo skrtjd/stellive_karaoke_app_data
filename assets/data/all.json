@@ -6773,6 +6773,23 @@
     }
   },
   {
+    "title": "Burning Line",
+    "originalArtist": "이터널 리턴, 유즈하 리코, 사키하네 후야",
+    "collaboWith": "이터널 리턴",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "riko",
+      "category": "collabo",
+      "file": "assets/data/riko/collabo.json",
+      "location": [
+        1
+      ]
+    }
+  },
+  {
     "title": "알고있지만",
     "originalArtist": "나이트오프(Night Off)",
     "tj": "77359",
