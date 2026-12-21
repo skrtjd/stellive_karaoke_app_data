@@ -1,6 +1,6 @@
 {
   "yuni":   ["original", "cover", "concert", "playlist"],
-  "huya":   ["original", "cover", "playlist"],
+  "huya": ["original", "cover", "collabo", "playlist"],
   "hina":   ["original", "cover", "collabo", "playlist"],
   "mashiro":  ["original", "cover", "playlist"],
   "lize":  ["original", "cover", "collabo", "playlist", "concert"],
