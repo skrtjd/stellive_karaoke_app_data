@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "files": [
     "GS/concerts_ID.json",
     "GS/cover_ID.json",
@@ -10,6 +10,7 @@
     "hina/original_ID.json",
     "hina/playlist_ID.json",
     "hiyori/cover_ID.json",
+    "huya/collabo_ID.json",
     "huya/cover_ID.json",
     "kanna/collabo_ID.json",
     "kanna/concerts_ID.json",
