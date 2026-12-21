@@ -17,7 +17,7 @@
       { "song_ID": "S000385" },
       { "song_ID": "S000425" }
     ],
-    "providers": ["TJ", "KY"],
+    "providers": ["TJ"],
     "reward": "요청한 멤버로 그린 아크릴 키링",
     "enabled": true
   }
