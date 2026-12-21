@@ -12,7 +12,7 @@
   "toa":  ["original","cover", "playlist"],
   "rang":  ["original","cover", "playlist"],
   "hiyori":  ["original","cover", "playlist"],
-  "mary":  ["original","cover", "playlist"],
+  "mary":  ["original","cover", "collabo", "playlist"],
   "kanna":  ["original", "cover", "collabo", "playlist", "concert"],
   "GS":     ["original", "cover", "concert"]
 }
