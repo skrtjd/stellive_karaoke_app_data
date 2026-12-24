@@ -9899,6 +9899,22 @@
     }
   },
   {
+    "title": "10,000 Hours",
+    "originalArtist": "​Dan+Shay,Justin Bieber​",
+    "tj": "23444",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": "96921",
+    "_source": {
+      "member": "tabi",
+      "category": "cover",
+      "file": "assets/data/tabi/cover.json",
+      "location": [
+        22
+      ]
+    }
+  },
+  {
     "title": "한 페이지가 될 수 있게",
     "originalArtist": "DAY6",
     "tj": "91725",
