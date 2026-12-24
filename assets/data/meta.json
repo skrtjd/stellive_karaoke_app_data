@@ -1,6 +1,6 @@
 {
-  "dataVersion": 25,
-  "updatedAt": "2026-12-24T12:19:25+00:00",
+  "dataVersion": 26,
+  "updatedAt": "2026-12-24T12:20:12+00:00",
   "files": {
     "assets/data/archive.json": {
       "sha256": "82f5130d9cb3f23109b5b096548dec2e1920989780ebbfc1da04a497edbe1510"
@@ -90,7 +90,7 @@
       "sha256": "387096a71abad616c7c292de075cc10623c2fe04b4f5198f64b595aa59d8c019"
     },
     "assets/data/nana/cover_ID.json": {
-      "sha256": "845c5788241d4588e826ffc48858a1422c4cf6f6982ecd2f81b5c0e9f8d2d833"
+      "sha256": "d716ce3edccd6e9ff8255ed588a4fd88bd2c9e7ebdf7f859ecaf80b2eb233bd0"
     },
     "assets/data/nana/original_ID.json": {
       "sha256": "d7e3847d5958cc5868c38237aca24a9fd2dd4010cccb2aedb1f7eef874b24b02"
