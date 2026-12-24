@@ -1,6 +1,6 @@
 {
-  "dataVersion": 27,
-  "updatedAt": "2026-12-24T16:11:23+00:00",
+  "dataVersion": 28,
+  "updatedAt": "2026-12-24T16:11:53+00:00",
   "files": {
     "assets/data/archive.json": {
       "sha256": "9fd8476d69a9a66b903e5e9b008af2295454967eaa50fbb8deddfab134d6a461"
@@ -138,7 +138,7 @@
       "sha256": "b013e4368cc2f91fd9c1be90d074075b81cffadba1bc1a33ebbad1bebdae8e54"
     },
     "assets/data/tabi/cover_ID.json": {
-      "sha256": "ffdd0fc1d6d1024026abeeb011e176fe2099217d5f40f90be0a053d2b87ad3af"
+      "sha256": "97425418a007854ba9f7ed70a4eb43b6c00e6dc745727540b3eccf147ed60347"
     },
     "assets/data/tabi/original_ID.json": {
       "sha256": "612942a939c28a23b1c625cf6d1ab7ffc57e5ece1404770b19fc3a3fa974921e"
