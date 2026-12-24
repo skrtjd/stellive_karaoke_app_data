@@ -5917,6 +5917,22 @@
     }
   },
   {
+    "title": "Santa Tell Me",
+    "originalArtist": "Ariana Grande",
+    "tj": "22833",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": "79578",
+    "_source": {
+      "member": "nana",
+      "category": "cover",
+      "file": "assets/data/nana/cover.json",
+      "location": [
+        33
+      ]
+    }
+  },
+  {
     "title": "Born To Run",
     "originalArtist": "하나코 나나",
     "collaboWith": "봉누도 OST",
