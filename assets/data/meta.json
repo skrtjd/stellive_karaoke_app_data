@@ -1,6 +1,6 @@
 {
-  "dataVersion": 23,
-  "updatedAt": "2026-12-22T11:47:55+00:00",
+  "dataVersion": 24,
+  "updatedAt": "2026-12-24T09:12:27+00:00",
   "files": {
     "assets/data/archive.json": {
       "sha256": "829ee8f7c739f5e952ead7c49d601f2aa69f0527734f71bec4f30e1396552b36"
@@ -105,7 +105,7 @@
       "sha256": "00ce4d3a79aa3aac6a50985e0baae0ac461653ff5957d52dd32a6b7f213d3361"
     },
     "assets/data/riko/cover_ID.json": {
-      "sha256": "37dde63e492abb0be686a7ae81eae78c658c58a578a93283d21ecdb4f416b092"
+      "sha256": "b69885cd40d6b2ccca1c79cbb7880a59ffbc081bfe9b580b63fdc5f75ad7fe8f"
     },
     "assets/data/riko/original_ID.json": {
       "sha256": "ec3492b8bfeb2eb5f431406da92970d4a2dfa00ada1292bd87d6d4450fd52506"
