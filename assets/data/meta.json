@@ -1,6 +1,6 @@
 {
-  "dataVersion": 31,
-  "updatedAt": "2026-12-25T07:34:50+00:00",
+  "dataVersion": 32,
+  "updatedAt": "2026-12-25T07:35:07+00:00",
   "files": {
     "assets/data/archive.json": {
       "sha256": "c1ada1c7d8a786c6012025d8c7f434ae00802eda2d7c7cb0bfe7338b22b36222"
@@ -129,7 +129,7 @@
       "sha256": "7c69f99412a6e5ae52051b0493f22bee5f09fdb8ef5377927525f9355ee268a4"
     },
     "assets/data/shibuki/cover_ID.json": {
-      "sha256": "53cfd0517732efc6865f21f103fc3e5ab1c87094c4f293ec93cefbfb62721e3c"
+      "sha256": "a8b909b721e32b02c61b291f848ee8f5c2c5a26b74661e719aa926ff8bcc5b80"
     },
     "assets/data/shibuki/original_ID.json": {
       "sha256": "fa377705c40f655063f41450ac6961214c3fb78d16a24b3a19807ff854f2c13b"
