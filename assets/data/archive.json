@@ -1,46 +1,94 @@
 [
-{
-    "song_ID":"S000512",
-    "title": "10,000 Hours",
-    "title_jp": null,
-        "originalArtist": "Dan+Shay, Justin Bieber",
-    "tj": "23444",
-    "tj60": null,
-    "tj60mr": null,
-    "ky": "96921",
-    "japan":
     {
-      "joysound": [
-{
-          "type": "music_video",
-          "number": "521683",
-          "label": "뮤직비디오"
+        "song_ID":"S000514",
+        "title": "회전하는 하늘 토끼",
+        "title_jp": "回る空うさぎ",
+        "originalArtist": "Orangestar(feat.初音ミク)",
+        "tj": null,
+        "tj60": null,
+        "tj60mr": null,
+        "ky": null,
+        "japan":
+        {
+            "joysound": [
+                {
+                    "type": "standard",
+                    "number": "691942",
+                    "label": "일반 반주
+                },
+                {
+                    "type": "vocal_assist",
+                    "number": "972119",
+                    "label": "보컬 어시스트"
+                }
+            ],
+            "dam": [
+                {
+                    "type": "standard",
+                    "number": "7652-22",
+                    "label": "일반 반주"
+                }
+            ]
         }
-],
-      "dam": [
-{
-          "type": "official_video",
-          "number": "1075-19",
-          "label": "생음"
-        },{
-          "type": "standard",
-          "number": "1075-67",
-          "label": "일반 반주"
-        },
+    },
+    {
+        "song_ID":"S000513",
+        "title": "후(WHOO)",
+        "title_jp": null,
+        "originalArtist": "위수(WISUE)",
+        "tj": null,
+        "tj60": null,
+        "tj60mr": null,
+        "ky": null,
+        "japan":
         {
-          "type": "official_video",
-          "number": "1075-90",
-          "label": "프로오케(プロオケ)"
-        },
+            "joysound": [],
+            "dam": []
+        }
+    },
+    {
+        "song_ID":"S000512",
+        "title": "10,000 Hours",
+        "title_jp": null,
+        "originalArtist": "Dan+Shay, Justin Bieber",
+        "tj": "23444",
+        "tj60": null,
+        "tj60mr": null,
+        "ky": "96921",
+        "japan":
         {
-          "type": "standard",
-          "number": "1075-74",
-          "label": "Nipponglish ver."
-        }               
-]
-    }
-  },
-{
+            "joysound": [
+                {
+                    "type": "music_video",
+                    "number": "521683",
+                    "label": "뮤직비디오"
+                }
+            ],
+            "dam": [
+                {
+                    "type": "official_video",
+                    "number": "1075-19",
+                    "label": "생음"
+                },
+                {
+                    "type": "standard",
+                    "number": "1075-67",
+                    "label": "일반 반주"
+                },
+                {
+                    "type": "official_video",
+                    "number": "1075-90",
+                    "label": "프로오케(プロオケ)"
+                },
+                {
+                    "type": "standard",
+                    "number": "1075-74",
+                    "label": "Nipponglish ver."
+                }               
+            ]
+        }
+    },
+    {
     "song_ID":"S000511",
     "title": "Santa Tell Me",
     "title_jp": null,
