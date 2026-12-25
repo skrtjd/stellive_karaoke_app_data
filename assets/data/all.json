@@ -9513,6 +9513,22 @@
     }
   },
   {
+    "title": "回る空うさぎ(회전하는 하늘 토끼)",
+    "originalArtist": "Orangestar(feat.初音ミク)",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "shibuki",
+      "category": "cover",
+      "file": "assets/data/shibuki/cover.json",
+      "location": [
+        25
+      ]
+    }
+  },
+  {
     "title": "도깨비꽃",
     "originalArtist": "텐코 시부키",
     "collaboWith": "TAK",
