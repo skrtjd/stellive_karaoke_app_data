@@ -1,6 +1,6 @@
 {
-  "dataVersion": 30,
-  "updatedAt": "2026-12-25T07:32:17+00:00",
+  "dataVersion": 31,
+  "updatedAt": "2026-12-25T07:34:50+00:00",
   "files": {
     "assets/data/archive.json": {
       "sha256": "c1ada1c7d8a786c6012025d8c7f434ae00802eda2d7c7cb0bfe7338b22b36222"
@@ -75,7 +75,7 @@
       "sha256": "760c2c3126cd52a3705338bdc0c00e6c08f78b86e28d6ac2cb54063fd59b5952"
     },
     "assets/data/mashiro/cover_ID.json": {
-      "sha256": "4065c2581f1a6984d4259ea8134bbbd3be249ee98d1e36abd8451a85cff2daa8"
+      "sha256": "f84a9298a5f7c4379fa4e7ce3ffb093dd0d3ed97f234c721685d9ec2c1832843"
     },
     "assets/data/mashiro/mingical_ID.json": {
       "sha256": "8ddb4280d73b09940d95a714feb3f88ede65aa4e6565b0afc004fea8bf86401c"
