@@ -1,6 +1,6 @@
 {
-  "dataVersion": 35,
-  "updatedAt": "2026-12-29T05:32:26+00:00",
+  "dataVersion": 36,
+  "updatedAt": "2026-12-30T11:02:26+00:00",
   "files": {
     "assets/data/archive.json": {
       "sha256": "4bf9844dc7bf2ce24af79919ebb28eceb0b59d2d9bf955f2b4892add2ecdae54"
@@ -36,7 +36,7 @@
       "sha256": "ed821a25e64799018c42be2713bd00bb1953a6df8c60bd97183160a07283abc2"
     },
     "assets/data/huya/cover_ID.json": {
-      "sha256": "23cd4e631d61f7379b6dc5f9062be4b294b2315f5da4dfc8be096ded230e313c"
+      "sha256": "c25053377991535cc7f86bce4acdd3ffe7b63b49f7b066d21de2e6c9ebc88cdd"
     },
     "assets/data/kanna/collabo_ID.json": {
       "sha256": "61ccd2e7dc98cfaee3c64df6770018b5cf4b2d926e165c21e7f71c67d7c6696b"
