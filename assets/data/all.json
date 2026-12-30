@@ -2332,6 +2332,22 @@
     }
   },
   {
+    "title": "비밀의 화원",
+    "originalArtist": "IU",
+    "tj": "96538",
+    "tj60": null,
+    "tj60mr": "62482",
+    "ky": "90566",
+    "_source": {
+      "member": "huya",
+      "category": "cover",
+      "file": "assets/data/huya/cover.json",
+      "location": [
+        7
+      ]
+    }
+  },
+  {
     "title": "Burning Line",
     "originalArtist": "이터널 리턴, 유즈하 리코, 사키하네 후야",
     "collaboWith": "이터널 리턴",
