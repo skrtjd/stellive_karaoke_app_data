@@ -566,6 +566,75 @@
 				"ky": "75842"
 			}
 		]
+	},
+	{
+		"playlistTitle": "별건 아니고... 올해도 함께해 줘서 고마워! 💙 ꣑ৎ ‧₊˚ ⋆❆˚ | 아오쿠모 린의 보카로 냉동고🍨",
+		"songs": [
+			{
+				"title": "モニタリング(모니터링)",
+				"originalArtist": "DECO*27(feat.初音ミク)",
+				"tj": "52468",
+				"tj60": null,
+				"tj60mr": null,
+				"ky": "57766"
+			},
+			{
+				"title": "ループザルーム(루프 더 룸)",
+				"originalArtist": "ルシノ(feat.初音ミク)",
+				"tj": null,
+				"tj60": null,
+				"tj60mr": null,
+				"ky": null
+			},
+			{
+				"title": "マーシャル・マキシマイザー(마셜 맥시마이저)",
+				"originalArtist": "柊マグネタイト(feat.可不)",
+				"tj": "90295",
+				"tj60": null,
+				"tj60mr": null,
+				"ky": null
+			},
+			{
+				"title": "world.execute(me);",
+				"originalArtist": "Mili",
+				"tj": null,
+				"tj60": null,
+				"tj60mr": null,
+				"ky": null
+			},
+			{
+				"title": "㋰責任集合体((무)책임집합체)",
+				"originalArtist": "マサラダ(feat.重音テトSV)",
+				"tj": null,
+				"tj60": null,
+				"tj60mr": null,
+				"ky": null
+			},
+			{
+				"title": "ドリームレス・ドリームス(Dreamless Dreams)",
+				"originalArtist": "はるまきごはん(feat.初音ミク)",
+				"tj": null,
+				"tj60": null,
+				"tj60mr": null,
+				"ky": null
+			},
+			{
+				"title": "月陽-ツキアカリ-(월양 -달빛-)",
+				"originalArtist": "みきとP(feat.GUMI)",
+				"tj": null,
+				"tj60": null,
+				"tj60mr": null,
+				"ky": null
+			},
+			{
+				"title": "アヤノの幸福理論(아야노의 행복이론)",
+				"originalArtist": "みきとP(feat.GUMI)",
+				"tj": null,
+				"tj60": "28169",
+				"tj60mr": null,
+				"ky": "43820"
+			}
+		]
 	}
 ]
 
