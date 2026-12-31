@@ -1,5 +1,37 @@
 [
     {
+        "song_ID":"S000517",
+        "title": "마셜 맥시마이저",
+        "title_jp": "マーシャル・マキシマイザー",
+        "originalArtist": "柊マグネタイト(feat.可不)",
+        "tj": "90295",
+        "tj60": null,
+        "tj60mr": null,
+        "ky": null,
+        "japan":
+        {
+            "joysound": [
+                {
+                    "type": "official_video",
+                    "number": "717175",
+                    "label": "본인 영상"
+                },                
+                {
+                    "type": "standard",
+                    "number": "495343",
+                    "label": "일반 반주"
+                }
+            ],
+            "dam": [
+                {
+                    "type": "standard",
+                    "number": "7654-64",
+                    "label": "일반 반주"
+                }
+            ]
+        }
+    },
+    {
         "song_ID":"S000516",
         "title": "루프 더 룸",
         "title_jp": "ループザルーム",
