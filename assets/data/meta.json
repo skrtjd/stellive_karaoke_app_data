@@ -1,9 +1,9 @@
 {
-  "dataVersion": 37,
-  "updatedAt": "2026-12-31T14:10:42+00:00",
+  "dataVersion": 38,
+  "updatedAt": "2026-12-31T15:05:42+00:00",
   "files": {
     "assets/data/archive.json": {
-      "sha256": "4bf9844dc7bf2ce24af79919ebb28eceb0b59d2d9bf955f2b4892add2ecdae54"
+      "sha256": "623f8ab569edbe89ceffa4219467f44838072103d7561deb109acbd1b57fd097"
     },
     "assets/data/GS/concerts_ID.json": {
       "sha256": "a8dd0b158a5c521906280e699764f4049918529c37437b371a03b9c77c4328f9"
@@ -123,7 +123,7 @@
       "sha256": "2f7507a88a80fc2a47ed1aafd5cf4c52fbe7c86f0734cbeb1670d0d1e42f0b63"
     },
     "assets/data/rin/playlist_ID.json": {
-      "sha256": "df9f8cf0260b7c8dba643c85955bcfa0d8393f9e0fbb26eec89a22c130658323"
+      "sha256": "b31ba35635be1256e83e59922cf419cb394accc72f4e413be24b51ec3fc03e3a"
     },
     "assets/data/shibuki/collabo_ID.json": {
       "sha256": "7c69f99412a6e5ae52051b0493f22bee5f09fdb8ef5377927525f9355ee268a4"
