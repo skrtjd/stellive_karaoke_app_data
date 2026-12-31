@@ -9129,6 +9129,142 @@
     }
   },
   {
+    "title": "モニタリング(모니터링)",
+    "originalArtist": "DECO*27(feat.初音ミク)",
+    "tj": "52468",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": "57766",
+    "_source": {
+      "member": "rin",
+      "category": "playlist",
+      "file": "assets/data/rin/playlist.json",
+      "location": [
+        5,
+        0
+      ]
+    }
+  },
+  {
+    "title": "ループザルーム(루프 더 룸)",
+    "originalArtist": "ルシノ(feat.初音ミク)",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "rin",
+      "category": "playlist",
+      "file": "assets/data/rin/playlist.json",
+      "location": [
+        5,
+        1
+      ]
+    }
+  },
+  {
+    "title": "マーシャル・マキシマイザー(마셜 맥시마이저)",
+    "originalArtist": "柊マグネタイト(feat.可不)",
+    "tj": "90295",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "rin",
+      "category": "playlist",
+      "file": "assets/data/rin/playlist.json",
+      "location": [
+        5,
+        2
+      ]
+    }
+  },
+  {
+    "title": "world.execute(me);",
+    "originalArtist": "Mili",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "rin",
+      "category": "playlist",
+      "file": "assets/data/rin/playlist.json",
+      "location": [
+        5,
+        3
+      ]
+    }
+  },
+  {
+    "title": "㋰責任集合体((무)책임집합체)",
+    "originalArtist": "マサラダ(feat.重音テトSV)",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "rin",
+      "category": "playlist",
+      "file": "assets/data/rin/playlist.json",
+      "location": [
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "title": "ドリームレス・ドリームス(Dreamless Dreams)",
+    "originalArtist": "はるまきごはん(feat.初音ミク)",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "rin",
+      "category": "playlist",
+      "file": "assets/data/rin/playlist.json",
+      "location": [
+        5,
+        5
+      ]
+    }
+  },
+  {
+    "title": "月陽-ツキアカリ-(월양 -달빛-)",
+    "originalArtist": "みきとP(feat.GUMI)",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "rin",
+      "category": "playlist",
+      "file": "assets/data/rin/playlist.json",
+      "location": [
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "title": "アヤノの幸福理論(아야노의 행복이론)",
+    "originalArtist": "みきとP(feat.GUMI)",
+    "tj": null,
+    "tj60": "28169",
+    "tj60mr": null,
+    "ky": "43820",
+    "_source": {
+      "member": "rin",
+      "category": "playlist",
+      "file": "assets/data/rin/playlist.json",
+      "location": [
+        5,
+        7
+      ]
+    }
+  },
+  {
     "title": "Berry Verry Strawberry",
     "originalArtist": "텐코 시부키",
     "tj": "70682",
