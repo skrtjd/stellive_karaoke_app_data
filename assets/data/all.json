@@ -1677,6 +1677,22 @@
     }
   },
   {
+    "title": "ハジメテノオト(첫소리)",
+    "originalArtist": "malo(feat.初音ミク)",
+    "tj": null,
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "hina",
+      "category": "cover",
+      "file": "assets/data/hina/cover.json",
+      "location": [
+        40
+      ]
+    }
+  },
+  {
     "title": "불꽃(Seed of Hope)",
     "originalArtist": "시라유키 히나",
     "collaboWith": "명일방주",
