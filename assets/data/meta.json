@@ -1,6 +1,6 @@
 {
-  "dataVersion": 39,
-  "updatedAt": "2027-01-01T10:05:58+00:00",
+  "dataVersion": 40,
+  "updatedAt": "2027-01-01T10:06:19+00:00",
   "files": {
     "assets/data/archive.json": {
       "sha256": "be08e6455d748aa0d153dfc7c4acf8b2c43335087fa189e77aa495c483d146fd"
@@ -18,7 +18,7 @@
       "sha256": "ec937d4a2cc17c7ac0a2896ef940f67657de40745bd272db6212be560ed6af76"
     },
     "assets/data/hina/cover_ID.json": {
-      "sha256": "1f77a6f5af41aae961702195f1d0668b73894642758c30dd82afa4d864adc7ce"
+      "sha256": "65a66209a2abe7096e0b2cff0267274260fa5b94760d29651e3aee17e277ee60"
     },
     "assets/data/hina/medley_ID.json": {
       "sha256": "28a730ae18b47f3aa293fe4297ecee6062ca6c57185025eadd3f535012285ffc"
