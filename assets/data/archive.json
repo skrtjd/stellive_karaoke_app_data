@@ -1,5 +1,32 @@
 [
     {
+        "song_ID":"S000522",
+        "title": "첫소리",
+        "title_jp": "ハジメテノオト",
+        "originalArtist": "malo(feat.初音ミク)",
+        "tj": null,
+        "tj60": null,
+        "tj60mr": null,
+        "ky": null,
+        "japan":
+        {
+            "joysound": [
+                {
+                    "type": "standard",
+                    "number": "316377",
+                    "label": "일반 반주"
+                }
+            ],
+            "dam": [
+                {
+                    "type": "standard",
+                    "number": "7600-03",
+                    "label": "일반 반주"
+                }
+            ]
+        }
+    },
+    {
         "song_ID":"S000521",
         "title": "월양 -달빛-",
         "title_jp": "月陽-ツキアカリ-",
