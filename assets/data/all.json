@@ -5131,6 +5131,22 @@
     }
   },
   {
+    "title": "パジャマパーティーズのうた(파자마 파티즈의 노래)",
+    "originalArtist": "파자마 파티스 (Pajama Parties)",
+    "tj": "68986",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "mashiro",
+      "category": "cover",
+      "file": "assets/data/mashiro/cover.json",
+      "location": [
+        22
+      ]
+    }
+  },
+  {
     "title": "조용히 완전히 영원히",
     "originalArtist": "너드커넥션(Nerd Connection)",
     "tj": "82231",
