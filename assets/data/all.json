@@ -2364,6 +2364,22 @@
     }
   },
   {
+    "title": "パジャマパーティーズのうた(파자마 파티즈의 노래)",
+    "originalArtist": "파자마 파티스 (Pajama Parties)",
+    "tj": "68986",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "huya",
+      "category": "cover",
+      "file": "assets/data/huya/cover.json",
+      "location": [
+        8
+      ]
+    }
+  },
+  {
     "title": "Burning Line",
     "originalArtist": "이터널 리턴, 유즈하 리코, 사키하네 후야",
     "collaboWith": "이터널 리턴",
