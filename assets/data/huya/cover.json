@@ -55,14 +55,22 @@
     "tj60mr": null,
     "ky": null
   },
-      {
-        "title": "비밀의 화원",
-        "originalArtist": "IU",
-        "tj": "96538",
-        "tj60": null,
-        "tj60mr": "62482",
-        "ky": "90566"
-      }
+  {
+    "title": "비밀의 화원",
+    "originalArtist": "IU",
+    "tj": "96538",
+    "tj60": null,
+    "tj60mr": "62482",
+    "ky": "90566"
+  },
+  {
+    "title": "パジャマパーティーズのうた(파자마 파티즈의 노래)",
+    "originalArtist": "파자마 파티스 (Pajama Parties)",
+    "tj": "68986",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null
+  }
 ]
 
 
