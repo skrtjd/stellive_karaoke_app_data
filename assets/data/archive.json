@@ -1,5 +1,32 @@
 [
     {
+        "song_ID":"S000523",
+        "title": "파자마 파티즈의 노래",
+        "title_jp": "パジャマパーティーズのうた",
+        "originalArtist": "파자마 파티스(Pajama Parties)",
+        "tj": "68986",
+        "tj60": null,
+        "tj60mr": null,
+        "ky": null,
+        "japan":
+        {
+            "joysound": [
+                {
+                    "type": "standard",
+                    "number": "316377",
+                    "label": "일반 반주"
+                }
+            ],
+            "dam": [
+                {
+                    "type": "standard",
+                    "number": "7600-03",
+                    "label": "일반 반주"
+                }
+            ]
+        }
+    },
+    {
         "song_ID":"S000522",
         "title": "첫소리",
         "title_jp": "ハジメテノオト",
