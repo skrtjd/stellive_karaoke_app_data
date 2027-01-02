@@ -10515,6 +10515,22 @@
     }
   },
   {
+    "title": "パジャマパーティーズのうた(파자마 파티즈의 노래)",
+    "originalArtist": "파자마 파티스 (Pajama Parties)",
+    "tj": "68986",
+    "tj60": null,
+    "tj60mr": null,
+    "ky": null,
+    "_source": {
+      "member": "yuni",
+      "category": "cover",
+      "file": "assets/data/yuni/cover.json",
+      "location": [
+        15
+      ]
+    }
+  },
+  {
     "title": "자그만 기적(A Tiny Miracle)",
     "originalArtist": "아야츠노 유니",
     "collaboWith": "호랑이 들어와요 2",
