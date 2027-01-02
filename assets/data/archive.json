@@ -3,7 +3,7 @@
         "song_ID":"S000523",
         "title": "파자마 파티즈의 노래",
         "title_jp": "パジャマパーティーズのうた",
-        "originalArtist": "파자마 파티스(Pajama Parties)",
+        "originalArtist": "파자마 파티스[パジャマパーティーズ]",
         "tj": "68986",
         "tj60": null,
         "tj60mr": null,
@@ -13,14 +13,19 @@
             "joysound": [
                 {
                     "type": "standard",
-                    "number": "316377",
+                    "number": "627080",
                     "label": "일반 반주"
+                },    
+                {
+                    "type": "guide_vocal",
+                    "number": "349753",
+                    "label": "가이드 보컬"
                 }
             ],
             "dam": [
                 {
                     "type": "standard",
-                    "number": "7600-03",
+                    "number": "3392-57",
                     "label": "일반 반주"
                 }
             ]
